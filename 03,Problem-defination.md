@@ -1,0 +1,141 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  
+<h2>TEAM Number - 5</h2>
+
+<table>
+  <tr>
+    <th>Questions</th>
+    <th>Answers</th>
+    <th>Objective</th>
+    <th>Function</th>
+    <th>Constraint</th>
+  </tr>
+  <tr>
+    <td>Does this system prioritize patient comfort over speed?</td>
+    <td>Yes</td>
+    <td>yes</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Does it increase fuel consumption?</td>
+    <td>No, slightly</td>
+    <td></td>
+    <td></td>
+    <td>yes</td>
+  </tr>
+  <tr>
+    <td>Can it adjust automatically based on conditions?</td>
+    <td>Yes</td>
+    <td></td>
+    <td>yes</td>
+    <td>yes</td>
+  </tr>
+  <tr>
+    <td>Can it function without sensors?</td>
+    <td>No, it requires minimum 4-6 sensors</td>
+    <td></td>
+    <td></td>
+    <td>yes</td>
+  </tr>
+  <tr>
+    <td>Must the system be lightweight?</td>
+    <td>Yes</td>
+    <td></td>
+    <td></td>
+    <td>yes</td>
+  </tr>
+  <tr>
+    <td>Does the system require a backup power source?</td>
+    <td>No, it needs primary vehicle battery 12V or 48V</td>
+    <td></td>
+    <td></td>
+    <td>yes</td>
+  </tr>
+  <tr>
+    <td>Should the system enhance handling and stability?</td>
+    <td>Yes</td>
+    <td>yes</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Should the system prioritize safety?</td>
+    <td>Yes</td>
+    <td>yes</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Does the system adjust automatically to the terrain condition?</td>
+    <td>Yes</td>
+    <td></td>
+    <td>yes</td>
+    <td>yes</td>
+  </tr>
+  <tr>
+    <td>What’s the cost of the device</td>
+    <td>Under 5000</td>
+    <td></td>
+    <td></td>
+    <td>yes</td>
+  </tr>
+  <tr>
+    <td>Will the system have adjustable spring stiffness?</td>
+    <td>Yes</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Can we control it using a smartphone app?</td>
+    <td>Yes</td>
+    <td></td>
+    <td>yes</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Will the suspension adjust instantly?</td>
+    <td>Yes, in milliseconds</td>
+    <td></td>
+    <td>yes</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Does this system need frequent maintenance?</td>
+    <td>No, it's designed to be durable</td>
+    <td></td>
+    <td>yes</td>
+    <td>yes</td>
+  </tr>
+  <tr>
+    <td>Does this system have a warranty?</td>
+    <td>Yes</td>
+    <td></td>
+    <td></td>
+    <td>yes</td>
+  </tr>
+  <tr>
+    <td>Can I install it in my car if it doesn't already have one?</td>
+    <td>Yes</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Does the device responds to the terrain based on sensor input or image input sensor</td>
+    <td>Yes</td>
+    <td></td>
+    <td></td>
+    <td>yes</td>
+  </tr>
+</table>
+
+</body>
+</html>
+
+Let me know if you'd like this table in a downloadable file or need any styling tweaks.
