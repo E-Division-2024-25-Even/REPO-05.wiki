@@ -142,11 +142,11 @@
 
 ![image](https://github.com/user-attachments/assets/0115d796-8ba3-43b8-861f-2a82d657edc3)
 
-Problem definition 01
+##  Problem definition 01
 The objective is to design an adaptive suspension system that enhances comfort, safety, and stability during transportation over uneven terrains or rough surfaces. This system should aim to minimize the impact of shocks and vibrations on the transported loads, ensuring smooth and reliable operation in varying environmental conditions. Additionally, the suspension system should prioritize efficiency and adaptability, making it versatile and suitable for a wide range of applications.
 
-Problem definition 02
+##  Problem definition 02
 The goal is to develop an adaptive suspension system that enhances comfort and safety during transportation over uneven terrains or rough surfaces. This system should actively absorb shocks and vibrations to minimize disturbances, maintain stability for the transported load, and ensure smooth operation even in challenging conditions. Additionally, the suspension system should include features that improve maneuverability and adaptability, allowing it to perform efficiently in diverse environments and applications.
 
-Problem definition 03
+##  Problem definition 03
 The goal is to design an adaptive suspension system to enhance comfort and safety during transportation over uneven terrains or rough surfaces. The system should absorb shocks and vibrations, maintain stability for transported loads, and ensure smooth and reliable performance in challenging environments. In addition to these objectives and functions, the design must adhere to specific constraints. The system should have a maximum load capacity of 150 kg, adapt to terrain inclinations ranging from 0° to 30°, and effectively dampen vibrations within a frequency range of 10 Hz to 50 Hz. It must be lightweight, with a maximum weight of 20 kg, and ensure durability for at least 10,000 usage cycles while remaining cost-effective and compliant with safety standards.
